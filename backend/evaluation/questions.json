@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "category": "factual",
+    "question": "What was NVIDIA's first graphics accelerator called?",
+    "expected": "NV1"
+  },
+  {
+    "id": 2,
+    "category": "factual",
+    "question": "Which company did NVIDIA acquire to enter the mobile processor market?",
+    "expected": "MediaQ"
+  },
+  {
+    "id": 3,
+    "category": "factual",
+    "question": "What was Microsoft's first hardware product release?",
+    "expected": "Microsoft Mouse"
+  },
+  {
+    "id": 4,
+    "category": "factual",
+    "question": "How much did Microsoft pay to acquire GitHub?",
+    "expected": "$7.5 billion"
+  },
+  {
+    "id": 5,
+    "category": "factual",
+    "question": "In what year did Tesla begin production of the Roadster?",
+    "expected": "2008"
+  },
+  {
+    "id": 6,
+    "category": "factual",
+    "question": "Who succeeded Ze'ev Drori as CEO of Tesla in October 2008?",
+    "expected": "Elon Musk"
+  },
+  {
+    "id": 7,
+    "category": "factual",
+    "question": "What was the name of the SpaceX autonomous spaceport drone ship that achieved the first successful sea landing?",
+    "expected": "Of Course I Still Love You"
+  },
+  {
+    "id": 8,
+    "category": "factual",
+    "question": "What was the original name of Microsoft before it became Microsoft?",
+    "expected": "Micro-Soft"
+  },
+  {
+    "id": 9,
+    "category": "multi_step",
+    "question": "Compare the founding years of Microsoft and NVIDIA: which company was founded earlier and in what year?",
+    "expected": "Microsoft was founded earlier in 1975"
+  },
+  {
+    "id": 10,
+    "category": "multi_step",
+    "question": "What was the research project name for Google at Stanford, and who were the two co-founders who developed it?",
+    "expected": "BackRub"
+  },
+  {
+    "id": 11,
+    "category": "insufficient_evidence",
+    "question": "What was Apple's total annual net profit from iPhone sales in 2024?",
+    "expected": "do not contain enough information"
+  },
+  {
+    "id": 12,
+    "category": "insufficient_evidence",
+    "question": "Who succeeded Jeff Bezos as the CEO of Amazon in July 2021?",
+    "expected": "do not contain enough information"
+  }
+]
